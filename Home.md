@@ -14,12 +14,12 @@ Agregar todo
 * Los B-trees están optimizados para no tenes tantas operaciones en el disco.
 * Un B-tree gráficamente:
 * Los B-trees reducen la profundidad del árbol.
-* Siempre está balanceado
-* Los nodos se llaman páginas
-* La excepción de la raíz, los nodos siempre están medio llenos
-* Un B-tree de orden m tiene las siguientes características
-⮕ Todas las hojas están en el mismo nivel
-⮕ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves)
-⮕ Como mínimo cada nodo (excepto la raíz) tiene al menos m/2 ramas
+* Siempre está balanceado.
+* Los nodos se llaman páginas.
+* La excepción de la raíz, los nodos siempre están medio llenos.
+* Un B-tree de orden m tiene las siguientes características.
+⮕ Todas las hojas están en el mismo nivel.
+⮕ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves).
+⮕ Como mínimo cada nodo (excepto la raíz) tiene al menos m/2 ramas.
 
 ![B-Tree](https://static.javatpoint.com/ds/images/b-tree.png)
