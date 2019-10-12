@@ -21,4 +21,5 @@ Agregar todo
 ⮕ Todas las hojas están en el mismo nivel
 ⮕ Todos los nodos tienen a lo sumo m ramas (y m-1 llaves)
 ⮕ Como mínimo cada nodo (excepto la raíz) tiene al menos m/2 ramas
-![B-Tree](https://www.google.com/imgres?imgurl=https%3A%2F%2Fstatic.javatpoint.com%2Fds%2Fimages%2Fb-tree.png&imgrefurl=https%3A%2F%2Fwww.javatpoint.com%2Fb-tree&docid=w36es0sTURhGxM&tbnid=aFdpMTCNFf4lFM%3A&vet=10ahUKEwjQmubZtZXlAhVRdt8KHU0SD-IQMwhAKAMwAw..i&w=1286&h=518&bih=763&biw=1536&q=b-tree&ved=0ahUKEwjQmubZtZXlAhVRdt8KHU0SD-IQMwhAKAMwAw&iact=mrc&uact=8)
+
+![B-Tree](https://static.javatpoint.com/ds/images/b-tree.png)
