@@ -39,7 +39,7 @@ Agregar todo
 
 ![](http://www.it.uc3m.es/java/2012-13/units/arboles/guides/2/img/ast_tree.jpg)
 
-* Para convertir el árbol a expresión, simplemente se debe recorrer el árbol con alguna de las siguientes formas:
+* Para convertir el árbol a expresión, simplemente se debe recorrer el árbol con alguna de las siguientes formas:   
 ⮕ Infijo (hijo izq, raíz, hijo derecho)   
 ⮕ Postfijo (izquierdo, derecha, raíz)   
 ⮕ Prefijo (raíz, izquierdo, derecho)
