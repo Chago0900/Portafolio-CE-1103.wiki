@@ -49,3 +49,30 @@ Agregar todo
 ![](https://users.dcc.uchile.cl/~bebustos/apuntes/cc30a/Estructuras/arbolExpresiones.gif)
      
 
+
+## Estructuras de datos generales
+
+* Los grafos son estructuras de datos generales aplicables en muchas áreas como 
+⮕ Sociología  
+⮕ Química  
+⮕ Geografía  
+⮕ Criminología  
+
+* Un grafo G agrupa entidades ue representan conceptos
+* Se compone de vértices / nodos que representan cada entidad y de aristas / arcos que representan relaciones entre los nodos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
