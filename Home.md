@@ -61,7 +61,25 @@ Agregar todo
 * Un grafo G agrupa entidades ue representan conceptos
 * Se compone de vértices / nodos que representan cada entidad y de aristas / arcos que representan relaciones entre los nodos
 
+![](http://www.hci.uniovi.es/Products/DSTool/images/grafos/estructura1.gif)
 
+* Un grupo puede ser dirigido o no dirigido. El ejemplo anterior es un grafo no dirigido. El siguiente es un grafo dirigido
+
+![](http://www.hci.uniovi.es/Products/DSTool/images/grafos/estructura2.gif)
+
+
+* Los arcos pueden tener magnitud, creando un grafo con peso
+
+![](http://matematicasparacomputadora.weebly.com/uploads/1/3/9/6/13968799/7283403.png?388)
+
+
+* El grado de un nodo es la cantidad de conexiones en las que participa. Por ejemplo: v1 = 2
+* En un grafo dirigido hay garfo saliente y entrante
+
+* Un camino P = {v0, v1, v2,...vn} es el conjunto de vértices que conectan v0 ⮕ vn
+* Un ciclo es un camino que empieza y terminan en el mismo nodo
+* Un grafo es acíclico si no tiene ciclos
+* Un DAG (Directed aclyclic graph) es un nodo dirigido sin ciclos.
 
 
 
