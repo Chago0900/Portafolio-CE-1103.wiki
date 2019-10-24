@@ -82,8 +82,36 @@ Agregar todo
 * Un DAG (Directed aclyclic graph) es un nodo dirigido sin ciclos.
 
 
+### Cómo se implementa un grafo?
+
+* Hay dos formas :  
+⮕ Matriz de adyacencia  
+⮕ Listas de adyacencia  
+
+### Matriz de adyacencia
+
+* Dado un grafo de n vértices, se construye una matriz de n x n donde cada elemento aij tiene uno de los elementos de los siguientes valores:
+⮕ 1 si hay arco ai - aj  
+⮕ 0 en caso contrario  
+
+![](http://1.bp.blogspot.com/_GGEsIjhj-Ro/S--QDhMNeHI/AAAAAAAAADI/6t1bWnnBQq4/s320/Matriz+Adyacentes.jpg)
+
+* Una lista de adyacencia es una lista enlazada donde cada elemento es un nod de grafo. Cada elemento tiene una lista con sus conexiones
+
+![](https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg)
 
 
+### Cómo se recorre un grafo?
+
+* Se recorre desde un nodo específico y hasta recorrer todos los nodos alcanzables
+
+⮕ Recorrido por anchura (FiFo) : 
+
+![](https://pazmorales.files.wordpress.com/2014/06/imagen-1.png)
+
+⮕ Recorrido por profundidad (LiFo) : 
+
+![](https://pazmorales.files.wordpress.com/2014/06/imagen-2.png)
 
 
 
