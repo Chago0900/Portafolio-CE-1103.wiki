@@ -1,4 +1,4 @@
-Welcome to the Portafolio-CE-1103 wiki!
+Welcome to the The Best Portafolio-CE-1103 wiki ever!
 
 Agregar todo
 
@@ -117,8 +117,43 @@ Agregar todo
 
 
 
+## La ruta más corta entre un nodo y el resto
 
+* Es uno de los problemas más comunes de grafos
+* Edgar Dijsktra propone un algoritmo que calcula la ruta más corta
+⮕ Grafo con peso  
+⮕ Grafo dirigido  
 
+![Distancia entre nodos de un grafo](https://lamdiscreta.files.wordpress.com/2011/12/1.jpg)
 
+### Pasos
+
+* Asignar a todos los nodos infinitos menos al inicial
+
+⮕ A: null  
+⮕ B: infinito  
+⮕ C: infinito  
+⮕ D: infinito  
+⮕ E: infinito  
+
+* Calcular el valor a todos los nodos a partir de A
+
+⮕ A: null  
+⮕ B: 8
+⮕ C: infinito  
+⮕ D: 7
+⮕ E: infinito  
+⮕ F: infinito
+
+* Seleccionar el nodo menor y nos movemos a este. Se recalculan usando el nuevo nodo como "puente". (Calcular la ruta más corta al nodo)(El mayor es infinito)
+
+⮕ A: null  
+⮕ B: 8
+⮕ C: 10  
+⮕ D: 7
+⮕ E: 11
+⮕ F: infinito  (Siempre va a a ser mayor a los demás)
+
+* Se sigue seleccionando el menor no visitado y se recalcula
 
 
