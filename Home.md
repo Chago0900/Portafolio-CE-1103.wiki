@@ -1,24 +1,29 @@
 Welcome to the The Best Portafolio-CE-1103 wiki ever!
 Conceptos Básicos en la Programación Orientada a Objetos
 Objeto:
-Se caracteriza por dos cosas:
-• Cualidades
-• Comportamientos
-Todos los objetos son referencias
-Abtracción:
-Tomar algo complicado y expresarlo en términos propios // Modelar en base a conceptos básicos
-Encapsulamiento:
-Privar los atributos de ser cambiados, solo leídos
-• Todos los atributos de los objetos deben ser private
-Modificadores de acceso:
-• Public:
-• Private:
-• Protected:
+Se caracteriza por dos cosas:  
+• Cualidades  
+• Comportamientos  
+Todos los objetos son referencias  
+
+Abtracción:  
+Tomar algo complicado y expresarlo en términos propios // Modelar en base a conceptos básicos  
+
+Encapsulamiento:  
+Privar los atributos de ser cambiados, solo leídos  
+• Todos los atributos de los objetos deben ser private  
+
+Modificadores de acceso:  
+• Public:  
+• Private:  
+• Protected:  
 • Friendly… nada:
-Overload:
-Dos métodos con el mismo nombre, pero diferentes parámetros
-Código:
-Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos
+
+Overload:  
+Dos métodos con el mismo nombre, pero diferentes parámetros  
+
+Código:  
+Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos  
 
 Agregar todo
 
