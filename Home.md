@@ -1,6 +1,6 @@
-Welcome to the The Best Portafolio-CE-1103 wiki ever!
-Conceptos Básicos en la Programación Orientada a Objetos
-Objeto:
+Welcome to the The Best Portafolio-CE-1103 wiki ever!  
+##  Conceptos Básicos en la Programación Orientada a Objetos  
+Objeto:  
 Se caracteriza por dos cosas:  
 • Cualidades  
 • Comportamientos  
@@ -25,7 +25,350 @@ Dos métodos con el mismo nombre, pero diferentes parámetros
 Código:  
 Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos  
 
-Agregar todo
+
+##   UML y Patrones de Diseño
+
+**SDLS (Software Development Lifecycle)**  
+1. Recopilacion de requerimientos  
+2. Analisis de requerimientos  
+3. Diseño de software  
+4. Implementacion  
+5. Pruebas  
+6. Instalacion y mantenimiento  
+
+**Modelo de cascada / Waterfall:  **
+Crisis de Software  
+En orden concreto  
+Falló después de un tiempo  
+Modelo en espiral:  
+Rational Unified Process:  
+• UML  
+Ingenieria de Software  
+Codigo/Software de calidad:  
+• Que funcione  
+• Que sea mantenible  
+• Que sea reusable  
+• Que se ajuste al tiempo y presupuesto del proyecto  
+
+Tutelada por SEI  
+Existen estándares ISO  
+
+## UML y Patrones de Diseño  
+
+Diseño Orientado a Objetos:   
+•	Modelo para guiar al programador durante el proceso de diseño de software bajo el paradigma OO  
+•	Provee un conjunto de principios para calificar qué tan bien está el diseño de software  
+
+Primera Fase: Modelo Conceptual  
+•	Entender el dominio del problema y crear un modelo conceptual. Este modelo se puede hacer a criterio del diseñador  
+•	Debe ser fácil de entender  
+•	Story Board  
+•	Cómo calza el software en el cuadro completo?  
+
+Segunda Fase: Análisis  
+•	Construir historias de usuario / Requerimientos  
+•	User Stories siguen un formato: (“Entrevistar usuarios”)  
+“Yo como __(rol)__ quiero ser capaz de __(acción)__ con el fin de __(objetivos)__”  
+•	Se pueden crear prototipos para entender mejor el problema  
+
+Tercera Fase: Arquitectura  
+•	Definir la estructura de la solución para cumplir los requerimientos funcionales y de calidad  
+•	Documentar las decisiones  
+
+Cuarta Fase: Diseño Detallado  
+•	Construir, de forma iterativa, un diseño del sistema por construir  
+Paso #1: Identifique las clases  
+•	Busque los sustantivos en las historias de usuario  
+•	Algunos sustantivos se convertirán en clases. Otros se eliminarán y otros se unen  
+•	Las clases deben tener una sola responsabilidad  
+Paso #2: Identifique asociaciones  
+•	Identificar cómo interactúan entre sí  
+•	Una asociación tiende a convertirse en un articulo  
+Paso #3: Identifique atributos y métodos  
+
+## Patrones de Diseño  
+•	Un patrón es una regularidad  
+•	En el software hay regularidades o problemas recurrentes  
+•	Reutilizar buenas soluciones es una buena práctica conocida por los ingenieros de software (Basar nuevas soluciones en experiencias previas)  
+
+Patrón de Diseño  
+•	Solución general para un problema común en un contexto dado  
+•	Es una buena práctica  
+•	Son conocidas por muchos profesionales a nivel mundial  
+
+Hay tres categorías de Patrones de Diseño:   
+ Creacionales: Determinan cómo crear objetos  
+•	Patrón Factory: crea una clase factory que crea objetos concretos mediante un selector. El caller no conoce las clases concretas  
+•	*Builder: Delegar la construcción de una clase compleja a una clase complementaria.  
+
+
+public class Phone {  
+     private camara;  
+     private touchID;  
+     private radio;  
+     public Phone (Builder builder) {  
+         this.camara = builder.camara;  
+          …………………….  
+     }  
+     Public static class Builder  
+     Phonepl = new Phone    
+  
+
+•	Singleton: Patrón que permite restringir la instanciación de una clase. Únicamente se puede instanciar una sola clase.  
+
+
+public class Singleton {  
+     private static Singleton instance = null;  
+     private Singleton() {  
+          ………………..   
+          ………………..  
+     }  
+     public void doSomething() {  
+         …………………  
+         …………………  
+     }  
+     public static Singleton getInstance() {  
+          if (instance == null) {  
+               instance = new Singleton () {  
+          }  
+          return instance;  
+     }  
+}  
+
+main:  
+          Singleton.getInstance().doSomething();  
+          Singleton var = Singleton.getInstance();  
+     
+  
+•	Prototype  
+
+
+
+
+Estructurales: cómo usar objetos entre sí mediante composición   
+•	Adapter  
+•	Bridge  
+•	Cumposite  
+•	Decorator  
+•	*Facade: Crea una clase que funciona como fachada para un subsistema complejo. El caller interactúa con el Facade y no con el subsistema directamente  
+•	Proxy  
+
+De comportamiento: cómo comunicar objetos sin componentes directamente  
+•	Intérprete  
+•	Cadena de responsabilidad  
+•	Comando  
+•	Iterador  
+•	Memento  
+•	Observer  
+
+
+## Estructuras de datos lineales  
+
+TDA   
+•	Tipos de datos abstractos  
+•	Fundamento matemático  
+•	Listas enlazadas:   
+Add  
+addFirst  
+addLast  
+remove  
+removeFirst  
+•	Arboles  
+•	Grafos  
+•	Colas/Pilas  
+
+Arrays  
+•	Colección finita y bien definida de elementos de “x” tipo  
+•	Cada elemento está contiguo uno al otro en memoria  
+•	Pros:   
+Lectura / Escritura rápida  
+•	Contras:   
+Eliminación / Inserción en posiciones aleatorias si no hay espacio  
+No puede crecer/decrecer por demanda  
+
+  
+Int [ ] a = new int [8]  
+a [0] = 10;  
+a [7] = 20;  
+
+sys.out (a[3])  
+
+Matrices (Arrays multidimensionales)   
+•	No todos los elementos están contiguos  
+int [ ] [ ] m = new int [2] [2];  
+
+## Listas enlazadas  
+
+•	Estructura de datos dinámica  
+•	Crece o decrece por demanda  
+•	No está contigua en memoria  
+•	Lista secuencial de elementos  
+•	Cada elemento es un nodo  
+
+                                                                                    ||
+
+•	Un nodo es un objeto compuesto por dos elementos:  
+El valor que guarda o dato  
+Referencia al siguiente elemento de la lista  
+
+
+
+
+                                               
+                                                          
+•	La lista tiene una referencia al primer elemento  
+
+Package list  
+___ nodo  
+public list       
+    
+class nodo {  
+     int dato;  
+     nodo next;  
+     public nodo (int dato) {  
+          this.dato = dato;  
+          thist.next = null;  
+     }  
+}  
+
+public class list {  
+     private nodo first;  
+     public list ( ) {  
+          this.first = null;  
+     }  
+public void addLast (int e) {  
+     if (this.first == null  
+     }               
+
+Listas simples   
+.  
+.  
+.  
+public void addFirst (int element) {  
+     if (this.first == null) {  
+          this.first = new Node (element);  
+     }else {  
+          Node temp = new Node (element);  
+          temp.next = this.first;  
+          this.first = temp;  
+     }  
+}  
+
+
+
+public void deletefirst ( ) {                                                                                                                       
+     if (this.first == null) {  
+          return;  
+     }else {  
+          Node temp = this.first;  
+          this.first = temp.next;  
+          temp.next = null;  
+     }  
+
+public void delete last ( ) {  
+     if (this.first != null) {  
+          if (this.first.next == null) {  
+               this.first = null;  
+          }else {  
+               node temp = this.first;  
+               while (temp.next.next != null){  
+                    temp = temp.next;  
+          }  
+}  
+
+
+
+
+
+
+
+
+
+Listas dobles  
+•	Se puede navegar hacia atrás  
+
+void addFirst (int element) {  
+     if (this.first == null){  
+          this.first = new Node (element);  
+     }else {  
+          Node n = new Node (element);  
+          n.next = this.first;  
+          this.first.prev = n;  
+          this.first = n;  
+     }  
+
+
+
+
+Listas circulares  
+•	Es una lista en la que cada nodo tiene un sucesor y un predecesor  
+
+El sucesor “último” es el “primero”  
+El predecesor del “primero” es el “último”  
+
+•	Iniciando en cualquier nodo, se puede reconocer la lista completa  
+•	El “first” apunta al “último elemento”  
+•	Son útiles cuando se necesita acceder rápidamente el inicio/fin de la lista  
+•	El recorrido se detiene cuando el current es igual al first  
+
+
+
+
+
+
+
+
+Pilas  
+•	Conjunto de elementos colocados uno sobre el otro  
+•	Únicamente se puede acceder el último elemento insertado  
+•	Siempre se inserta al final (el final se llama tope)  
+•	Naturaleza LIFO (Last input, first output)  
+•	Tiene 3 operaciones:  
+  
+Push: insertar un elemento en el tope  
+Pop: eliminar el elemento en el tope  
+Peek: ver el elemento en el tope  
+
+•	Se puede implementar con listas o con arrays  
+
+class Stack {  
+     private int maxsize;  
+     private Object [ ] Stackarray;  
+     private int topPosition = -1;  
+
+     void push (Object newObject) {  
+          if (topPosition < maxSize){  
+               Stackarray [++topPosition] = newObject;  
+          }  
+     }  
+     Object pop ( ) {  
+          return Stackarray [topPosition--];  
+     }  
+}  
+
+## Algoritmos de ordenamiento  
+
+•	Mantener listas de elementos ordenados es importante para facilitar las búsquedas  
+•	Una lista de elementos desordenados no permite realizar búsquedas de manera eficiente  
+•	Hay muchos algoritmos de ordenamiento  
+•	La meta es encontrar algoritmos cada vez más eficientes  
+
+Selección Sort:  
+•	Consiste en buscar el menor elemento, sacarlo de la lista, ponerlo en otra y repetir hasta que la lista original esté vacía  
+•	Este enfoque es costoso en términos de espacio  
+•	Se puede mejorar  
+static void selectSort() {  
+     int end = size – 1;  
+     for (int current = 0, current < end; current ++) {  
+          swap (current, minimo(current, end));                 / /current = primero de la lista  
+     }  
+}  
+
+Bubble Sort:  
+•	Consiste en “empujar” el mayor hacia el final de la lista  
+•	Únicamente se comparan elementos adyacentes  
+  
+Agregar todo  
 
 * * *
 
