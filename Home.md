@@ -461,15 +461,189 @@ class Radix {
 ![B-Tree](https://static.javatpoint.com/ds/images/b-tree.png)
 
 
+//---------- CLASE ARBOL------------------//  
+public class Arbol {  
+
+	private NodoArbol raiz;  
+	private int tamanio;  
+	private int altura;  
+
+	// contruir un arbol vacio  
+	public Arbol() {  
+		raiz = null;  
+		tamanio = 0;  
+	}  
+
+	public synchronized boolean agregarNodo(String valorInsertar, ListaEnlazadaSimple lista_ocurrencias) {  
+  
+		Collator comparador = Collator.getInstance();  
+		comparador.setStrength(Collator.TERTIARY);  
+		NodoArbol nuevo = new NodoArbol(valorInsertar, lista_ocurrencias);  
+
+		if (raiz == null) {  
+			raiz = nuevo;  
+			tamanio++;  
+		} else {  
+			NodoArbol auxiliar = raiz;  
+			NodoArbol padre;  
+			while (true) {  
+				padre = auxiliar;  
+				if (comparador.compare(valorInsertar, auxiliar.datos) == 0) {  
+					tamanio++;  
+					return false;  
+				} else {  
+					if (comparador.compare(valorInsertar, auxiliar.datos) < 0) {  
+						auxiliar = auxiliar.nodoIzquierdo;  
+						if (auxiliar == null) {  
+							padre.nodoIzquierdo = nuevo;  
+							tamanio++;  
+							return true;  
+						}  
+					} else {  
+						auxiliar = auxiliar.nodoDerecho;  
+						if (auxiliar == null) {  
+							padre.nodoDerecho = nuevo;  
+							tamanio++;  
+							return true;  
+						}  
+					}  
+				}  
+			}  
+		}  
+		return true;  
+	}  
+
+	// Metodo para buscar un Nodo en el arbol  //
+	public NodoArbol buscarNodo(String valor) {  
+		NodoArbol aux = raiz;  
+		Collator comparador = Collator.getInstance();  
+		comparador.setStrength(Collator.TERTIARY);  
+  
+		while (!aux.datos.equals(valor)) {  
+			if (comparador.compare(valor, aux.datos) < 0) {  
+				aux = aux.nodoIzquierdo;  
+			} else {  
+				aux = aux.nodoDerecho;  
+			}  
+  
+			if (aux == null) {  
+				return null;  
+			}  
+		}  
+		return aux;  
+	}  
+
+	public int getTamanio() {  
+		return tamanio;  
+	}  
+  
+	// altura arbol  
+	String[] niveles;  
+
+	public void imprimirNivel() {  
+		niveles = new String[altura + 1];  
+
+		imprimirNivel(raiz, 0);  
+		for (int i = 0; i < niveles.length; i++) {  
+			System.out.println(niveles[i] + " En nivel: " + i);  
+		}  
+	}  
+
+	private void imprimirNivel(NodoArbol pivote, int nivel2) {  
+		if (pivote != null) {  
+			niveles[nivel2] = pivote.getDatos() + ", " + ((niveles[nivel2] != null) ? niveles[nivel2] : "");  
+			imprimirNivel(pivote.getNododerecho(), nivel2 + 1);  
+			imprimirNivel(pivote.getNodoizquierdo(), nivel2 + 1);  
+		}  
+	}  
+
+	public int retornarAltura() {  
+		altura = 0;  
+		retornarAltura(raiz, 1);  
+		return altura;  
+	}  
+
+	private void retornarAltura(NodoArbol reco, int nivel) {  
+		if (reco != null) {  
+			retornarAltura(reco.getNodoizquierdo(), nivel + 1);  
+			if (nivel > altura) {  
+				altura = nivel;  
+			}  
+			retornarAltura(reco.getNododerecho(), nivel + 1);  
+		}  
+	}  
+  
+	/**  
+	 * Elimina arbol  
+	 */  
+	public void eliminar() {  
+		// Elimina el valor y la referencia a los demas nodos.  
+		raiz = null;  
+		// Reinicia el contador de tamanio de la lista a 0.  
+		tamanio = 0;  
+	}  
+
+}// fin clase arbol  
+
+public class NodoArbol {  
+
+	// miembros de acceso  
+	public NodoArbol nodoIzquierdo;  
+	public NodoArbol nodoDerecho;  
+	public String datos;  
+	public ListaEnlazadaSimple lista_ocurrencias;  
+
+	// iniciar dato y hacer de este nodo un nodo hoja  
+	public NodoArbol(String datos, ListaEnlazadaSimple lista_ocurrencias) {  
+		this.lista_ocurrencias = lista_ocurrencias;  
+		this.datos = datos;  
+		this.nodoIzquierdo = null; // el nodo no tiene hijos  
+		this.nodoDerecho = null;  
+	}  
+
+	public void setNodoizquierdo(NodoArbol nodoizquierdo) {  
+		this.nodoIzquierdo = nodoizquierdo;  
+	}  
+
+	public void setNododerecho(NodoArbol nododerecho) {  
+		this.nodoDerecho = nododerecho;  
+	}  
+
+	public void setDatos(String datos) {  
+		this.datos = datos;  
+	}  
+
+	public void setLista_ocurrencias(ListaEnlazadaSimple lista_ocurrencias) {  
+		this.lista_ocurrencias = lista_ocurrencias;  
+	}  
+
+	public NodoArbol getNodoizquierdo() {  
+		return nodoIzquierdo;  
+	}  
+
+	public NodoArbol getNododerecho() {  
+		return nodoDerecho;  
+	}  
+
+	public String getDatos() {  
+		return datos;  
+	}  
+
+	public ListaEnlazadaSimple getLista_ocurrencias() {  
+		return lista_ocurrencias;  
+	}  
+
+} // fin clase nodoarbol  
+
 ###     Árboles de Expresión
 
-* Una expresión una secuencia de "tokens" (componentes léxicos que siguen una estructura específica)
+* Una expresión una secuencia de "tokens" (componentes léxicos que siguen una estructura específica)  
 ⮕ operadores / palabras clave...   
-* Un árbol de expresión es un árbol binario con las siguientes propiedades:
-⮕ Cada hoja es un operando  
-⮕ Cada raíz son operadores  
+* Un árbol de expresión es un árbol binario con las siguientes propiedades:  
+⮕ Cada hoja es un operando    
+⮕ Cada raíz son operadores   
 ⮕ Cada subárbol es una subexpresión  
-* Los compiladores usan árboles de  expresión extensamente
+* Los compiladores usan árboles de  expresión extensamente  
 
 ###       a * (b + c) + d
 
