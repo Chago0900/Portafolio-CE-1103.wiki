@@ -1,28 +1,30 @@
-Welcome to the The Best Portafolio-CE-1103 wiki ever!  
+Welcome to the The Best Portafolio-CE-1103 wiki ever! 
+
+ 
 ##  Conceptos Básicos en la Programación Orientada a Objetos  
-Objeto:  
+**Objeto:**  
 Se caracteriza por dos cosas:  
 • Cualidades  
 • Comportamientos  
 Todos los objetos son referencias  
 
-Abtracción:  
+**Abtracción:**  
 Tomar algo complicado y expresarlo en términos propios // Modelar en base a conceptos básicos  
 
-Encapsulamiento:  
+**Encapsulamiento:**  
 Privar los atributos de ser cambiados, solo leídos  
 • Todos los atributos de los objetos deben ser private  
 
-Modificadores de acceso:  
+**Modificadores de acceso:**  
 • Public:  
 • Private:  
 • Protected:  
 • Friendly… nada:
 
-Overload:  
+**Overload:**  
 Dos métodos con el mismo nombre, pero diferentes parámetros  
 
-Código:  
+**Código:**  
 Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos  
 
 
@@ -36,7 +38,7 @@ Crear clases que sirvan de “molde” para crear objetos en la clase principal 
 5. Pruebas  
 6. Instalacion y mantenimiento  
 
-**Modelo de cascada / Waterfall:  **
+**Modelo de cascada / Waterfall:**  
 Crisis de Software  
 En orden concreto  
 Falló después de un tiempo  
@@ -55,27 +57,27 @@ Existen estándares ISO
 
 ## UML y Patrones de Diseño  
 
-Diseño Orientado a Objetos:   
+**Diseño Orientado a Objetos:**   
 •	Modelo para guiar al programador durante el proceso de diseño de software bajo el paradigma OO  
 •	Provee un conjunto de principios para calificar qué tan bien está el diseño de software  
 
-Primera Fase: Modelo Conceptual  
+**Primera Fase:** Modelo Conceptual  
 •	Entender el dominio del problema y crear un modelo conceptual. Este modelo se puede hacer a criterio del diseñador  
 •	Debe ser fácil de entender  
 •	Story Board  
 •	Cómo calza el software en el cuadro completo?  
 
-Segunda Fase: Análisis  
+**Segunda Fase:** Análisis  
 •	Construir historias de usuario / Requerimientos  
 •	User Stories siguen un formato: (“Entrevistar usuarios”)  
 “Yo como __(rol)__ quiero ser capaz de __(acción)__ con el fin de __(objetivos)__”  
 •	Se pueden crear prototipos para entender mejor el problema  
 
-Tercera Fase: Arquitectura  
+**Tercera Fase:** Arquitectura  
 •	Definir la estructura de la solución para cumplir los requerimientos funcionales y de calidad  
 •	Documentar las decisiones  
 
-Cuarta Fase: Diseño Detallado  
+**Cuarta Fase:** Diseño Detallado  
 •	Construir, de forma iterativa, un diseño del sistema por construir  
 Paso #1: Identifique las clases  
 •	Busque los sustantivos en las historias de usuario  
@@ -91,13 +93,13 @@ Paso #3: Identifique atributos y métodos
 •	En el software hay regularidades o problemas recurrentes  
 •	Reutilizar buenas soluciones es una buena práctica conocida por los ingenieros de software (Basar nuevas soluciones en experiencias previas)  
 
-Patrón de Diseño  
+**Patrón de Diseño**  
 •	Solución general para un problema común en un contexto dado  
 •	Es una buena práctica  
 •	Son conocidas por muchos profesionales a nivel mundial  
 
 Hay tres categorías de Patrones de Diseño:   
- Creacionales: Determinan cómo crear objetos  
+ **Creacionales:** Determinan cómo crear objetos  
 •	Patrón Factory: crea una clase factory que crea objetos concretos mediante un selector. El caller no conoce las clases concretas  
 •	*Builder: Delegar la construcción de una clase compleja a una clase complementaria.  
 
@@ -145,7 +147,7 @@ main:
 
 
 
-Estructurales: cómo usar objetos entre sí mediante composición   
+**Estructurales:** cómo usar objetos entre sí mediante composición   
 •	Adapter  
 •	Bridge  
 •	Cumposite  
@@ -153,7 +155,7 @@ Estructurales: cómo usar objetos entre sí mediante composición
 •	*Facade: Crea una clase que funciona como fachada para un subsistema complejo. El caller interactúa con el Facade y no con el subsistema directamente  
 •	Proxy  
 
-De comportamiento: cómo comunicar objetos sin componentes directamente  
+**De comportamiento:** cómo comunicar objetos sin componentes directamente  
 •	Intérprete  
 •	Cadena de responsabilidad  
 •	Comando  
@@ -177,7 +179,7 @@ removeFirst
 •	Grafos  
 •	Colas/Pilas  
 
-Arrays  
+**Arrays**    
 •	Colección finita y bien definida de elementos de “x” tipo  
 •	Cada elemento está contiguo uno al otro en memoria  
 •	Pros:   
@@ -193,7 +195,7 @@ a [7] = 20;
 
 sys.out (a[3])  
 
-Matrices (Arrays multidimensionales)   
+**Matrices** (Arrays multidimensionales)   
 •	No todos los elementos están contiguos  
 int [ ] [ ] m = new int [2] [2];  
 
@@ -240,7 +242,7 @@ public void addLast (int e) {
      if (this.first == null  
      }               
 
-Listas simples   
+**Listas simples**   
 .  
 .  
 .  
@@ -279,12 +281,7 @@ public void delete last ( ) {
 
 
 
-
-
-
-
-
-Listas dobles  
+**Listas dobles**  
 •	Se puede navegar hacia atrás  
 
 void addFirst (int element) {  
@@ -300,7 +297,7 @@ void addFirst (int element) {
 
 
 
-Listas circulares  
+**Listas circulares**   
 •	Es una lista en la que cada nodo tiene un sucesor y un predecesor  
 
 El sucesor “último” es el “primero”  
@@ -311,14 +308,7 @@ El predecesor del “primero” es el “último”
 •	Son útiles cuando se necesita acceder rápidamente el inicio/fin de la lista  
 •	El recorrido se detiene cuando el current es igual al first  
 
-
-
-
-
-
-
-
-Pilas  
+**Pilas**  
 •	Conjunto de elementos colocados uno sobre el otro  
 •	Únicamente se puede acceder el último elemento insertado  
 •	Siempre se inserta al final (el final se llama tope)  
@@ -353,7 +343,7 @@ class Stack {
 •	Hay muchos algoritmos de ordenamiento  
 •	La meta es encontrar algoritmos cada vez más eficientes  
 
-Selección Sort:  
+**Selección Sort:**  
 •	Consiste en buscar el menor elemento, sacarlo de la lista, ponerlo en otra y repetir hasta que la lista original esté vacía  
 •	Este enfoque es costoso en términos de espacio  
 •	Se puede mejorar  
@@ -364,13 +354,91 @@ static void selectSort() {
      }  
 }  
 
-Bubble Sort:  
+**Bubble Sort:**  
 •	Consiste en “empujar” el mayor hacia el final de la lista  
 •	Únicamente se comparan elementos adyacentes  
   
-Agregar todo  
+class BubbleSort 
+{ 
+    void bubbleSort(int arr[]) 
+    { 
+        int n = arr.length; 
+        for (int i = 0; i < n-1; i++) 
+            for (int j = 0; j < n-i-1; j++) 
+                if (arr[j] > arr[j+1]) 
+                { 
+                    // swap arr[j+1] and arr[i] 
+                    int temp = arr[j]; 
+                    arr[j] = arr[j+1]; 
+                    arr[j+1] = temp; 
+                } 
+    } 
+  
+    /* Prints the array */
+    void printArray(int arr[]) 
+    { 
+        int n = arr.length; 
+        for (int i=0; i<n; ++i) 
+            System.out.print(arr[i] + " "); 
+        System.out.println(); 
+    } 
+  
+    // Driver method to test above 
+    public static void main(String args[]) 
+    { 
+        BubbleSort ob = new BubbleSort(); 
+        int arr[] = {64, 34, 25, 12, 22, 11, 90}; 
+        ob.bubbleSort(arr); 
+        System.out.println("Sorted array"); 
+        ob.printArray(arr); 
+    } 
+} 
 
-* * *
+**Radixsort**  
+class Radix { 
+  
+    // A utility function to get maximum value in arr[] 
+    static int getMax(int arr[], int n) 
+    { 
+        int mx = arr[0]; 
+        for (int i = 1; i < n; i++) 
+            if (arr[i] > mx) 
+                mx = arr[i]; 
+        return mx; 
+    } 
+  
+    // A function to do counting sort of arr[] according to 
+    // the digit represented by exp. 
+    static void countSort(int arr[], int n, int exp) 
+    { 
+        int output[] = new int[n]; // output array 
+        int i; 
+        int count[] = new int[10]; 
+        Arrays.fill(count,0); 
+  
+        // Store count of occurrences in count[] 
+        for (i = 0; i < n; i++) 
+            count[ (arr[i]/exp)%10 ]++; 
+  
+        // Change count[i] so that count[i] now contains 
+        // actual position of this digit in output[] 
+        for (i = 1; i < 10; i++) 
+            count[i] += count[i - 1]; 
+  
+        // Build the output array 
+        for (i = n - 1; i >= 0; i--) 
+        { 
+            output[count[ (arr[i]/exp)%10 ] - 1] = arr[i]; 
+            count[ (arr[i]/exp)%10 ]--; 
+        } 
+  
+        // Copy the output array to arr[], so that arr[] now 
+        // contains sorted numbers according to curent digit 
+        for (i = 0; i < n; i++) 
+            arr[i] = output[i]; 
+    }
+}
+
 
 ##     Árboles B
 
