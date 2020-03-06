@@ -23,7 +23,10 @@ Privar los atributos de ser cambiados, solo leídos
 
 **Overload:**  
 Dos métodos con el mismo nombre, pero diferentes parámetros  
-
+  
+**Polimorfismo**  
+Definir clases diferentes que tienen metodos iguales, pero se comportan diferente
+  
 **Código:**  
 Crear clases que sirvan de “molde” para crear objetos en la clase principal con aquellos atributos. Clases = Moldes de los objetos  
 
